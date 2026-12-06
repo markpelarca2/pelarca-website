@@ -202,16 +202,14 @@ nav a:hover { color: var(--terra-dark); }
   text-transform: uppercase;
 }
 
+.intro { text-align: center; }
+.narrow { max-width: 760px; }
+.intro h2 { font-size: 36px; }
 
-
-
-
-
-
-
-
-
-
+.intro p:last-child,
+.section-heading > p:last-child {
+  color: var(--muted);
+}
 
 .explore, .about { background: white; }
 
