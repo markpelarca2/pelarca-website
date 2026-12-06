@@ -20,7 +20,7 @@ body {
 }
 
 [hidden] {
-    display: none;
+    dislay: none;
 }
 
 a {
@@ -73,10 +73,10 @@ p { margin: 0 0 14px; }
 }
 
 .button:hover {
-  background: var(--terra-dark);
-  color: var(--ink)
-  transform: translateY(-2px);
-  box-shadow: 0 8px 20px #245c4522;
+    background: var(--terra-dark);
+    color: var(--ink);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 15px var(--muted);
 }
 
 .button.small { padding: 9px 16px; }
@@ -604,7 +604,7 @@ select {
   object-fit: cover;
 }
 
-.modal-content { padding: 28px; }
+.modal-content { padding: 40px; }
 .modal-content h2 { font-size: 27px; }
 
 .modal-price {
@@ -696,3 +696,4 @@ select {
     animation-duration: .01ms !important;
   }
 }
+
