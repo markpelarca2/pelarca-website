@@ -202,14 +202,16 @@ nav a:hover { color: var(--terra-dark); }
   text-transform: uppercase;
 }
 
-.intro { text-align: center; }
-.narrow { max-width: 760px; }
-.intro h2 { font-size: 36px; }
 
-.intro p:last-child,
-.section-heading > p:last-child {
-  color: var(--muted);
-}
+
+
+
+
+
+
+
+
+
 
 .explore, .about { background: white; }
 
@@ -604,7 +606,7 @@ select {
   object-fit: cover;
 }
 
-.modal-content { padding: 40px; }
+.modal-content { padding: 28px; }
 .modal-content h2 { font-size: 27px; }
 
 .modal-price {
