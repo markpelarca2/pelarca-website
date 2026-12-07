@@ -1,263 +1,255 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>LocalBite | Find your local flavor</title>
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LocalBite | Find your local flavor</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
 </head>
 <body>
-  <header class="header" id="top">
-    <div class="container nav-wrap">
-      <a class="logo" href="#top">LocalBite<span>.</span></a>
-      <button class="menu-toggle" id="menu-toggle" aria-label="Open menu">☰</button>
-      <nav id="nav-menu">
-        <a href="#explore">Explore</a>
-        <a href="#featured">Featured</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-        <a class="button small" href="#contact">List your business</a>
-      </nav>
-    </div>
-  </header>
-  <main>
-    <section class="hero">
-      <div class="container hero-content">
-        <p class="eyebrow light">Discover. Experience. Support local.</p>
-        <h1>Find your <span>local flavor.</span></h1>
-        <p>Discover authentic regional delicacies, home-based makers, and small businesses across the Philippines. Explore local specialties and connect with vendors directly.</p>
-        <div class="hero-buttons">
-          <a class="button" href="#explore">Explore local finds</a>
-          <a class="button outline" href="#about">Our story</a>
+</head>
+<body>
+    <header class="header" id="top">
+        <div class="container nav-wrap">
+            <a class="logo" href="#top">LocalBite<span>.</span></a>
+            <nav id="nav-menu">
+                <a href="#explore">Explore</a>
+                <a href="#featured">Featured</a>
+                <a href="about">About</a>
+                <a href="#contact">Contact</a>
+                <a class="button small" href="#contact">List your business</a>
+            </nav>
         </div>
-      </div>
-      <div class="hero-bottom">
-        <span>Local products</span>
-        <span>Authentic finds</span>
-        <span>Community stories</span>
-      </div>
-    </section>
-
-    <section class="intro section">
-      <div class="container narrow">
-        <p class="eyebrow">A taste of local life</p>
-        <h2>Every place has something<br><span>worth discovering.</span></h2>
-        <p>From hometown delicacies to handmade treasures, LocalBite brings local products and small businesses closer to people looking for something authentic.</p>
-      </div>
-    </section>
-
-    <section class="section explore" id="explore">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">Explore the directory</p>
-          <h2>Find something local.</h2>
-          <p>Search a dish, a vendor, or a town, or browse by place and category.</p>
-        </div>
-
-        <div class="search-row">
-          <input id="search-input" type="search" placeholder="Search products, vendors, or places..." aria-label="Search local finds">
-          <button class="button" id="search-button">Search</button>
-        </div>
-
-        <div class="filters">
-          <label>Place
-            <select id="place-select">
-              <option value="all">All places in the Philippines</option>
-              <option value="Iloilo City, Iloilo">Iloilo City, Iloilo</option>
-              <option value="Miagao, Iloilo">Miagao, Iloilo</option>
-              <option value="Vigan, Ilocos Sur">Vigan, Ilocos Sur</option>
-              <option value="Laoag, Ilocos Norte">Laoag, Ilocos Norte</option>
-              <option value="Baguio, Benguet">Baguio, Benguet</option>
-              <option value="Amadeo, Cavite">Amadeo, Cavite</option>
-              <option value="Cavite City, Cavite">Cavite City, Cavite</option>
-              <option value="Cebu City, Cebu">Cebu City, Cebu</option>
-              <option value="Legazpi, Albay">Legazpi, Albay</option>
-              <option value="Puerto Princesa, Palawan">Puerto Princesa, Palawan</option>
-              <option value="San Jose, Antique">San Jose, Antique</option>
-              <option value="Maramag, Bukidnon">Maramag, Bukidnon</option>
-              <option value="Davao City, Davao del Sur">Davao City, Davao del Sur</option>
-              <option value="Zamboanga City, Zamboanga del Sur">Zamboanga City, Zamboanga del Sur</option>
-              <option value="Cagayan de Oro, Misamis Oriental">Cagayan de Oro, Misamis Oriental</option>
-              <option value="Butuan, Agusan del Norte">Butuan, Agusan del Norte</option>
-              <option value="Malaybalay City, Bukidnon">Malaybalay City, Bukidnon</option>
-              <option value="Don Carlos, Bukidnon">Don Carlos, Bukidnon</option>
-              <option value="Manolo Fortich, Bukidnon">Manolo Fortich, Bukidnon</option>
-              <option value="Quezon, Bukidnon">Quezon, Bukidnon</option>
-            </select>
-          </label>
-
-          <div class="chips" id="category-buttons">
-            <button class="chip active" data-category="all">All finds</button>
-            <button class="chip" data-category="food">Food &amp; delicacies</button>
-            <button class="chip" data-category="souvenirs">Souvenirs</button>
-            <button class="chip" data-category="handicrafts">Handicrafts</button>
-            <button class="chip" data-category="products">Local products</button>
-          </div>
-        </div>
-
-        <p class="result-count" id="result-count"></p>
-        <div class="product-grid" id="product-grid"></div>
-        <p class="empty" id="empty-message" hidden>No local finds match your search. Try another keyword or clear the filters.</p>
-      </div>
-    </section>
-
-    <section class="section featured" id="featured">
-      <div class="container">
-        <div class="section-heading left">
-          <p class="eyebrow">Handpicked for you</p>
-          <h2>Featured local finds.</h2>
-        </div>
-
-        <div class="featured-grid">
-          <a class="feature-card feature-food" href="#explore" data-feature="food">
-            <div>
-              <span class="tag">Featured find</span>
-              <h3>Taste of tradition</h3>
-              <p>Discover the flavors that make local food special.</p>
-              <strong>Browse food &amp; delicacies →</strong>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="container hero-content">
+                <p class="eyebrow light">Discover. Experience. Support local.</p>
+                <h1>Find your <span>local flavor.</span></h1>
+                <p>Discover authentic regional delicacies, home-based makers, and small businesses across the Philippines. 
+                    Explore local specialties and connect with vendors directly.</p>
+                <div class="hero-buttons">
+                    <a class="button" href="#explore">Explore local finds</a>
+                    <a class="button outline" href="#about">About us</a>
+                </div>
             </div>
-          </a>
-
-          <a class="feature-card feature-craft" href="#explore" data-feature="handicrafts">
-            <div>
-              <span class="tag">Featured find</span>
-              <h3>Made by local hands</h3>
-              <p>Find crafts and creations made by local artisans.</p>
-              <strong>Browse handicrafts →</strong>
+            <div class="hero-bottom">
+                <span>Local products</span>
+                <span>Authentic finds</span>
+                <span>Community stories</span>
             </div>
-          </a>
+        </section>
+        <section class="intro section">
+            <div class="container narrow">
+                <p class="eyebrow"> A taste of local life</p>
+                <h2>Every place has something<br><span>worth discovering.</span></h2>
+                <p>From hometown delicacies to handmade treasures, LocalBite brings local products and small businesses closer to people looking for something authentic.</p>
+            </div>
+        </section>
+        <section class="section explore" id="explore">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">Explore the directory</p>
+                    <h2>Find something local.</h2>
+                    <p>Search a dish, a vendor, or a town, or browse by places and category.</p>
+                </div>
+                <div class="filters">
+                    <label> Place
+                        <select id="place-select">
+                            <option value="All">All places in the Philippines</option>
+                            <option value="Iloilo City, Iloilo">Iloilo City, Iloilo</option>
+                            <option value="Miagao, Iloilo">Miagao, Iloilo</option>
+                            <option value="Vigan, Ilocos Sur">Vigan, Ilocos Sur</option>
+                            <option value="Laoag, Ilocos Norte">Laoag, Ilocos Norte</option>
+                            <option value="Baguio, Benguet">Baguio, Benguet</option>
+                            <option value="Amadeo, Cavite">Amadeo, Cavite</option>
+                            <option value="Cavite City, Cavite">Cavite City, Cavite</option>
+                            <option value="Cebu City, Cebu">Cebu City, Cebu</option>
+                            <option value="Legazpi, Albay">Legazpi, Albay</option>
+                            <option value="Puerto Princesa, Palawan">Puerto Princesa, Palawan</option>
+                            <option value="San Jose, Antique">San Jose, Antique</option>
+                            <option value="Maramag, Bukidnon">Maramag, Bukidnon</option>
+                            <option value="Davao City, Davao del Sur">Davao City, Davao del Sur</option>
+                            <option value="Zamboanga City, Zamboanga del Sur">Zamboanga City, Zamboanga del Sur</option>
+                            <option value="Cagayan de Oro, Misamis Oriental">Cagayan de Oro, Misamis Oriental</option>
+                            <option value="Butuan, Agusan del Norte">Butuan, Agusan del Norte</option>
+                            <option value="Malaybalay City, Bukidnon">Malaybalay City, Bukidnon</option>
+                            <option value="Don Carlos, Bukidnon">Don Carlos, Bukidnon</option>
+                            <option value="Manolo Fortich, Bukidnon">Manolo Fortich, Bukidnon</option>
+                            <option value="Quezon, Bukidnon">Quezon, Bukidnon</option>
+                        </select>
+                    </label>
+                    <div class="chips" id="category-buttons">
+                        <button class="chip active" data-category="all">All finds</button>
+                        <button class="chip" data-category="food">Food &amp; delicacies</button>
+                        <button class="chip" data-category="souvenirs">Souvenirs</button>
+                        <button class="chip" data-category="handicrafts">Handicrafts</button>
+                        <button class="chip" data-category="products">Local products</button>
+                    </div>
+                </div>
+                <p class="result-count" id="result-count"></p>
+                <div class="product-grid" id="product-grid"></div>
+                <p class="empty" id="empty-message" hidden>No local finds match your search. Try another keyword or clear the filters.</p>
+            </div>
+        </section>
+        <section class="section featured" id="featured">
+            <div class="container">
+                <div class="section-heading left">
+                    <p class="eyebrow">Handpicked for you</p>
+                    <h2>Featured local finds.</h2>
+                </div>
+                <div class="featured-grid">
+                    <a class="feature-card feature-food href=#explore data-feature=food">
+                        <div>
+                            <span class="tag"> Featured find</span>
+                            <h3>Taste of traditions</h3>
+                            <p>Discover the flavors that make local food special.</p>
+                            <strong>Browse food &amp; delicacies</strong>
+                        </div>
+                    </a>
+                    <a class="feature-card feature-craft" href="#explore" data-feature="handicrafts">
+                        <div>
+                            <span class="tag">Featured find</span>
+                            <h3>Made by local hands</h3>
+                            <p>Find crafts and creations made by local artisans.</p>
+                            <strong>Browse handicrafts</strong>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <section class="section why-local">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">Why LocalBite?</p>
+                    <h2>Discover local. Support local.</h2>
+                </div>
+                <div class="benefits-grid">
+                    <article>
+                        <span>01</span>
+                        <h3>Discover more</h3>
+                        <p>Find local delecacies, products and businesses in one convenient directory instead of scattered posts.</p>
+                    </article>
+                    <article>
+                        <span>02</span>
+                        <h3>Support small businesses</h3>
+                        <p>Help local entrepreneurs and artisans reach more customers, even without a social media account.</p>
+                    </article>
+                    <article>
+                        <span>03</span>
+                        <h3>Connect directly</h3>
+                        <p>Message vendors to ask about products, prices and availability. No ordering system in the way.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="section about" id="about" >
+            <div class="container about-grid" >
+                <img src="images/dairy.jpg" alt="Traditional Hablon weaving">
+                <div>
+                    <h2>About us</h2>
+                    <p>LocalBite is a local discovery platform created to connect people with thw products, flavors and small business that make every community unique.</p>
+                    <p>We believe local entrepreneurs and artisans deserve opportunities to reach more people. Our directory keeps the vendor, the place and the contact details together in one view.</p>
+                    <a class="button" href="#contact">List your business</a>
+                </div>
+            </div>
+        </section>
+        <section class="section contact" id="contact">
+            <div class="container contact-grid">
+                <div>
+                    <p class="eyebrow light">Get connected</p>
+                    <h2>Have a local find to share?</h2>
+                    <p>Know a local business, artisan or product worth discovering? Send details and help more people find the treasures of your community.</p>
+                    <ul>
+                        <li>Free basic listing with your location and contact link</li>
+                        <li>Featured placement for a small monthly fee</li>
+                        <li>No online ordering system to manage</li>
+                    </ul>
+                    <p class="contact-note">Prefer email? <a href="LocalBite@gmail.com">LocalBiteOfficial@gmail.com</a></p>
+                </div>
+                <form class="vendor-form" id="vendor-form">
+                    <label>Your name<input id="vendor-name" required></label>
+                    <label>Business name<input id="vendor-business" required></label>
+                    <label>Place
+                        <select id="vendor-place" required>
+                            <option>Iloilo City, Iloilo</option>
+                            <option>Miagao, Iloilo</option>
+                            <option>Vigan, Ilocos Sur</option>
+                            <option>Laoag, Ilocos Norte</option>
+                            <option>Baguio, Benguet</option>
+                            <option>Amadeo, Cavite</option>
+                            <option>Cavite City, Cavite</option>
+                            <option>Cebu City, Cebu</option>
+                            <option>Legazpi, Albay</option>
+                            <option>Puerto Princesa, Palawan</option>
+                            <option>San Jose, Antique</option>
+                            <option>Maramag, Bukidnon</option>
+                            <option>Davao City, Davao del Sur</option>
+                            <option>Zamboanga City, Zamboanga del Sur</option>
+                            <option>Cagayan de Oro, Misamis Oriental</option>
+                            <option>Butuan, Agusan del Norte</option>
+                            <option>Malaybalay City, Bukidnon</option>
+                            <option>Don Carlos, Bukidnon</option>
+                            <option>Manolo Fortich, Bukidnon</option>
+                            <option>Quezon, Bukidnon</option>
+                        </select>
+                    </label>
+                    <label>Category
+                        <select id="vendor-category" required>
+                            <option value="">Select a category</option>
+                            <option>Food &amp; delicacies</option>
+                            <option>Souvenirs</option>
+                            <option>Handicrafts</option>
+                            <option>Local products</option>
+                        </select>
+                    </label>
+                    <label class="wide">Mobile number><input id="vendor-contact" type="tel" placeholder="0917 000 0000" required></label>
+                    <label class="wide">What do you sell?<textarea id="vendor-story" rows="4" minlength="20" required></textarea></label>
+                    <button class="button wide" type="submit">Request a listing</button>
+                    <p class="form-message wide" id="form-message" hidden> Thank you! Your sample listing request has been received.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <a class="logo light-logo" href="#top">LocalBite<span>.</span></a>
+                <p>Discover local. Support local.<br>Celebrate every find.</p>
+            </div>
+            <div>
+                <h3>Quick links</h3>
+                <a href="#explore">Explore</a>
+                <a href="#featured">Featured</a>
+                <a href="#about">About</a>
+                <a href="#contact">List your business</a>
+            </div>
+            <div>
+                <h3>Get in touch</h3>
+                <p>Have questions or want to be featured?</p>
+                <a href="LocalBite@gmail.com">LocalBiteOfficial@gmail.com</a>
+            </div>
         </div>
-      </div>
-    </section>
-
-
-    <section class="section why-local">
-      <div class="container
-        <div class="section-heading">
-          <p class="eyebrow">Why LocalBite?</p>
-          <h2>Discover local. Support local.</h2>
+    </footer>
+    <div class="modal" id="product-modal" hidden>
+        <div class="modal-backdrop" data-close></div></div>
+        <div class="mmodal-box">
+            <button class="modal-close" data-close>×</button>
+            <img id="modal-image" src="" alt="">
+            <div class="modal-content">
+                <p class="eyebrow" id="modal-category"></p>
+                <h2 id="modal-title"></h2>
+                <p class="modal-price" id="modal-price"></p>
+                <p id="modal-description"></p>
+                <p><b>Vendor:</b> <span id="modal-vendor"></span></p>
+                <p><b>Address:</b> <span id="modal-address"></span></p>
+                <p><strong>Availability: </strong><span id="modal-availability"></span></p>
+                <a class="button" id="modal-contact" href="#" target="_blank">Contact vendor</a>
+            </div>
         </div>
-
-
-        <div class="benefits-grid">
-          <article>
-            <span>01</span>
-            <h3>Discover more</h3>
-            <p>Find local delicacies, products, and businesses in one convenient directory instead of scattered posts.</p>
-          </article>
-          <article>
-            <span>02</span>
-            <h3>Support small businesses</h3>
-            <p>Help local entrepreneurs and artisans reach more customers, even without a social media account.</p>
-          </article>
-          <article>
-            <span>03</span>
-            <h3>Connect directly</h3>
-            <p>Message vendors to ask about products, prices, and availability. No ordering system in the way.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section about" id="about">
-      <div class="container about-grid">
-        <img src="images/dairy.jpg" alt="Traditional Hablon weaving">
-        <div>
-          <p class="eyebrow">Our story</p>
-          <h2>Beyond the product is a story worth telling.</h2>
-          <p>LocalBite is a local discovery platform created to connect people with the products, flavors, and small businesses that make every community unique.</p>
-          <p>We believe local entrepreneurs and artisans deserve opportunities to reach more people. Our directory keeps the vendor, the place, and contact details together in one view.</p>
-          <a class="button" href="#contact">List your business</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section contact" id="contact">
-      <div class="container contact-grid">
-        <div>
-          <p class="eyebrow light">Get connected</p>
-          <h2>Have a local find to share?</h2>
-          <p>Know a local business, artisan, or product worth discovering? Send the details and help more people find the treasures of your community.</p>
-          <ul>
-            <li>Free basic listing with your location and contact link</li>
-            <li>Featured placement for a small monthly fee</li>
-            <li>No online ordering system to manage</li>
-          </ul>
-          <p class="contact-note">Prefer email? <a href="mailto:hello@localbite.example">hello@localbite.example</a></p>
-        </div>
-
-        <form class="vendor-form" id="vendor-form">
-          <label>Your name<input id="vendor-name" required></label>
-          <label>Business name<input id="vendor-business" required></label>
-          <label>Place
-            <select id="vendor-place" required>
-              <option value="">Select a town or city</option>
-              <option>Iloilo</option>
-              <option>Bukidnon</option>
-              <option>Bohol</option>
-              <option>Vigan</option>
-              <option>Palawan</option>
-            </select>
-          </label>
-          <label>Category
-            <select id="vendor-category" required>
-              <option value="">Select a category</option>
-              <option>Food &amp; delicacies</option>
-              <option>Souvenirs</option>
-              <option>Handicrafts</option>
-              <option>Local products</option>
-            </select>
-          </label>
-          <label class="wide">Mobile number<input id="vendor-contact" type="tel" placeholder="0917 000 0000" required></label>
-          <label class="wide">What do you sell?<textarea id="vendor-story" rows="4" minlength="20" required></textarea></label>
-          <button class="button wide" type="submit">Request a listing</button>
-          <p class="form-message wide" id="form-message" hidden>Thank you! Your sample listing request has been received.</p>
-        </form>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container footer-grid">
-      <div>
-        <a class="logo light-logo" href="#top">LocalBite<span>.</span></a>
-        <p>Discover local. Support local.<br>Celebrate every find.</p>
-      </div>
-      <div>
-        <h3>Quick links</h3>
-        <a href="#explore">Explore</a>
-        <a href="#featured">Featured</a>
-        <a href="#about">About</a>
-        <a href="#contact">List your business</a>
-      </div>
-      <div>
-        <h3>Get in touch</h3>
-        <p>Have questions or want to be featured?</p>
-        <a href="mailto:hello@localbite.example">hello@localbite.example</a>
-      </div>
     </div>
-  </footer>
-
-  <div class="modal" id="product-modal" hidden>
-    <div class="modal-backdrop" data-close></div>
-    <div class="modal-box">
-      <button class="modal-close" data-close aria-label="Close">×</button>
-      <img id="modal-image" src="" alt="">
-      <div class="modal-content">
-        <p class="eyebrow" id="modal-category"></p>
-        <h2 id="modal-title"></h2>
-        <p class="modal-price" id="modal-price"></p>
-        <p id="modal-description"></p>
-        <p><b>Vendor:</b> <span id="modal-vendor"></span></p>
-        <p><b>Address:</b> <span id="modal-address"></span></p>
-        <p><strong>Availability: </strong><span id="modal-availability"></span></p>
-        <a class="button" id="modal-contact" href="#" target="_blank">Contact vendor</a>
-      </div>
-    </div>
-  </div>
-
-  <script src="script.js"></script>
 </body>
 </html>

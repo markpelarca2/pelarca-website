@@ -5,9 +5,6 @@ const CATEGORIES = {
   products: "Local products"
 };
 
-
-// 2. PRODUCTS
-
 const PRODUCTS = [
   {
     id: "lapaz-batchoy",
@@ -26,11 +23,11 @@ const PRODUCTS = [
     id: "pancit-molo",
     name: "Pancit Molo",
     vendor: "Molo Heritage Kitchen",
-    address: "Specific street address not provided, Iloilo City, Iloilo",
+    address: "12 San Pedro Street, Molo, Iloilo City",
     category: "food",
     price: "₱95",
     unit: "per bowl",
-    availability: "Please contact vendor for availability",
+    availability: "Monday to Saturday, 10:00 AM – 6:00 PM",
     description: "A comforting soup filled with pork dumplings and shredded chicken.",
     image: "pancit-molo.jpg",
     phone: "639171000102"
@@ -39,11 +36,11 @@ const PRODUCTS = [
     id: "piaya",
     name: "Piaya",
     vendor: "Tatay Ben's Piaya",
-    address: "Specific street address not provided, Iloilo City, Iloilo",
+    address: "Jaro Public Market, Jaro, Iloilo City",
     category: "food",
     price: "₱85",
     unit: "pack of 6",
-    availability: "Please contact vendor for availability",
+    availability: "Made daily; ships nationwide",
     description: "A thin, flaky flatbread filled with sweet muscovado sugar.",
     image: "piaya.jpg",
     phone: "639171000103"
@@ -52,11 +49,11 @@ const PRODUCTS = [
     id: "biscocho",
     name: "Biscocho",
     vendor: "Biscocho ni Manang",
-    address: "Specific street address not provided, Iloilo City, Iloilo",
+    address: "Iloilo Central Market, Iloilo City",
     category: "food",
     price: "₱70",
     unit: "250 g pack",
-    availability: "Please contact vendor for availability",
+    availability: "Daily, 6:00 AM – 6:00 PM",
     description: "Twice-baked bread coated with butter and sugar.",
     image: "biscocho.jpg",
     phone: "639171000104"
@@ -65,11 +62,11 @@ const PRODUCTS = [
     id: "hablon",
     name: "Hablon Shawl",
     vendor: "Miagao Hablon Weavers",
-    address: "Specific street address not provided, Miagao, Iloilo",
+    address: "Weaving Center, Miagao, Iloilo",
     category: "handicrafts",
     price: "₱850",
     unit: "each",
-    availability: "Please contact vendor for availability",
+    availability: "Made to order, 3–5 days",
     description: "A handwoven shawl made using traditional wooden looms.",
     image: "hablon.jpg",
     phone: "639171000105"
@@ -78,11 +75,11 @@ const PRODUCTS = [
     id: "longganisa",
     name: "Vigan Longganisa",
     vendor: "Casa Vigan Deli",
-    address: "Specific street address not provided, Vigan, Ilocos Sur",
+    address: "Barangay Sto. Niño, Vigan, Ilocos Sur",
     category: "food",
     price: "₱180",
     unit: "pack of 10",
-    availability: "Please contact vendor for availability",
+    availability: "Made daily; open 7:00 AM – 7:00 PM",
     description: "A flavorful local pork sausage known for its garlicky taste.",
     image: "longganisa.jpg",
     phone: "639171000106"
@@ -91,11 +88,11 @@ const PRODUCTS = [
     id: "bagnet",
     name: "Bagnet",
     vendor: "Laoag Bagnet House",
-    address: "Specific street address not provided, Laoag, Ilocos Norte",
+    address: "Nangalisan West, Laoag, Ilocos Norte",
     category: "food",
     price: "₱260",
     unit: "500 g",
-    availability: "Please contact vendor for availability",
+    availability: "Daily; pre-order for a whole slab",
     description: "Crispy deep-fried pork belly, a well-known Ilocano specialty.",
     image: "bagnet.jpg",
     phone: "639171000107"
@@ -104,11 +101,11 @@ const PRODUCTS = [
     id: "ube",
     name: "Ube Halaya",
     vendor: "Highland Ube Kitchen",
-    address: "Specific street address not provided, Baguio, Benguet",
+    address: "Session Road, Baguio, Benguet",
     category: "products",
     price: "₱220",
     unit: "500 g jar",
-    availability: "Please contact vendor for availability",
+    availability: "Daily; refrigerate after opening",
     description: "A creamy purple yam dessert cooked with milk and butter.",
     image: "ube-halaya.jpg",
     phone: "639171000108"
@@ -117,11 +114,11 @@ const PRODUCTS = [
     id: "barako",
     name: "Kapeng Barako",
     vendor: "Amadeo Barako Roasters",
-    address: "Specific street address not provided, Amadeo, Cavite",
+    address: "Amadeo Public Market, Amadeo, Cavite",
     category: "products",
     price: "₱250",
     unit: "250 g",
-    availability: "Please contact vendor for availability",
+    availability: "Roasted weekly",
     description: "Strong and aromatic Liberica coffee grown in the Philippines.",
     image: "barako.jpg",
     phone: "639171000109"
@@ -130,11 +127,11 @@ const PRODUCTS = [
     id: "bayong",
     name: "Buri Bayong",
     vendor: "Cavite Weavers Co-op",
-    address: "Specific street address not provided, Cavite City, Cavite",
+    address: "Pulo ni Sara, Cavite City, Cavite",
     category: "souvenirs",
     price: "₱350",
     unit: "each",
-    availability: "Please contact vendor for availability",
+    availability: "Made to order, 3 days",
     description: "A reusable market bag woven from buri palm strips.",
     image: "buri-bag.jpg",
     phone: "639171000110"
@@ -143,11 +140,11 @@ const PRODUCTS = [
     id: "tablea",
     name: "Tablea",
     vendor: "Cebu Cacao Collective",
-    address: "Specific street address not provided, Cebu City, Cebu",
+    address: "Carbon Market, Cebu City, Cebu",
     category: "products",
     price: "₱150",
     unit: "6 discs",
-    availability: "Please contact vendor for availability",
+    availability: "Daily; ships nationwide",
     description: "Traditional cacao tablets used to prepare Filipino hot chocolate.",
     image: "tablea.jpg",
     phone: "639171000111"
@@ -156,11 +153,11 @@ const PRODUCTS = [
     id: "daing",
     name: "Daing na Bisugo",
     vendor: "Taboan Seaside Catch",
-    address: "Specific street address not provided, Cebu City, Cebu",
+    address: "Taboan Public Market, Cebu City, Cebu",
     category: "food",
     price: "₱180",
     unit: "250 g",
-    availability: "Please contact vendor for availability",
+    availability: "Daily; morning catch arrives 5:00 AM",
     description: "Salted and sun-dried threadfin bream, a popular local seafood product.",
     image: "dried-fish.jpg",
     phone: "639171000112"
@@ -169,11 +166,11 @@ const PRODUCTS = [
     id: "pili",
     name: "Pili Nuts",
     vendor: "Albay Pili Kitchen",
-    address: "Specific street address not provided, Legazpi, Albay",
+    address: "Legazpi City Public Market, Legazpi, Albay",
     category: "products",
     price: "₱210",
     unit: "200 g",
-    availability: "Please contact vendor for availability",
+    availability: "Daily; ships nationwide",
     description: "Buttery pili nuts that are roasted, salted, or sweetened.",
     image: "pili-nuts.jpg",
     phone: "639171000113"
@@ -182,11 +179,11 @@ const PRODUCTS = [
     id: "nito",
     name: "Nito Basket",
     vendor: "Palawan Nito Craft",
-    address: "Specific street address not provided, Puerto Princesa, Palawan",
+    address: "Baywalk Crafts Row, Puerto Princesa, Palawan",
     category: "handicrafts",
     price: "₱480",
     unit: "each",
-    availability: "Please contact vendor for availability",
+    availability: "Made to order, 1 week",
     description: "A handmade basket woven from nito vines by local artisans.",
     image: "nito.jpg",
     phone: "639171000114"
@@ -195,336 +192,164 @@ const PRODUCTS = [
     id: "muscovado",
     name: "Muscovado Sugar",
     vendor: "Antique Muscovado Mill",
-    address: "Specific street address not provided, San Jose, Antique",
+    address: "San Jose Public Market, San Jose, Antique",
     category: "products",
     price: "₱120",
     unit: "500 g",
-    availability: "Please contact vendor for availability",
-    description: "Unrefined cane sugar with a rich caramel flavor.",
+    availability: "Daily; ships nationwide",
+    description: "Unrefined cane sugar with a rich molasses flavor.",
     image: "muscovado.jpg",
     phone: "639171000115"
   },
   {
-    id: "cempedak",
-    name: "Cempedak Fruit",
-    vendor: "Flores Ecofarm Resort Club",
-    address: "Specific street address not provided, Don Carlos, Bukidnon",
-    category: "food",
-    price: "₱800",
-    unit: "1 kg",
-    availability: "Please contact vendor for availability",
-    description: "A tropical fruit related to jackfruit, known for its sweet and creamy flesh.",
-    image: "cempedak.jpg",
-    phone: "639177717574"
-  },
-  {
     id: "pineapple",
-    name: "Pineapple Ice Cream",
-    vendor: "Pine Coop Store",
-    address: "Specific street address not provided, Manolo Fortich, Bukidnon",
-    category: "food",
-    price: "₱125",
+    name: "Bukidnon Sweet Pineapple",
+    vendor: "Manolo Fortich Highland Farms",
+    address: "Camp Philips, Manolo Fortich, Bukidnon",
+    category: "products",
+    price: "₱90",
     unit: "per piece",
-    availability: "Please contact vendor for availability",
-    description: "Creamy pineapple ice cream served inside a frozen mini pineapple shell.",
+    availability: "Monday to Saturday, 8:00 AM – 5:00 PM",
+    description: "Freshly harvested sweet highland pineapples from Bukidnon.",
     image: "pineapple.jpg",
-    phone: "639177183471"
+    phone: "639171000116"
   },
   {
-    id: "milk",
-    name: "Fresh Carabao Milk",
-    vendor: "Bukidnon Dairy",
-    address: "Specific street address not provided, Maramag, Bukidnon",
-    category: "food",
-    price: "₱70",
-    unit: "1 liter",
-    availability: "Please contact vendor for availability",
-    description: "Fresh pasteurized carabao milk available in plain and chocolate flavors.",
+    id: "dairy",
+    name: "Bukidnon Milk",
+    vendor: "CMU Bukidnon Dairy",
+    address: "Central Mindanao University, Maramag, Bukidnon",
+    category: "products",
+    price: "₱75",
+    unit: "500ml per bottle",
+    availability: "Monday to Saturday, 8:00 AM – 5:00 PM",
+    description: "Freshly produced milk from local cows in Bukidnon.",
     image: "dairy.jpg",
-    phone: "639399169719"
+    phone: "6396391000117"
   },
   {
-    id: "binaki",
-    name: "Binaki",
-    vendor: "Quezon Central Market",
-    address: "Specific street address not provided, Quezon, Bukidnon",
+    id: "cempedak",
+    name: "Cempedak",
+    vendor: "Brua Flores Ecofarm",
+    address: "Bocboc, Don Carlos, Bukidnon",
     category: "food",
-    price: "₱15",
-    unit: "per piece",
-    availability: "Please contact vendor for availability",
-    description: "A sweet steamed corn cake and a popular Bukidnon delicacy.",
-    image: "binaki.jpg",
-    phone: "639177716802"
+    price: "₱700",
+    unit: "per kilo",
+    availability: "September to October, Monday to Saturday, 8:00 AM – 5:00 PM",
+    description: "A tropical fruit similar to jackfruit, known for its sweet aroma and taste. Don Carlos became the cempedak capital of the Philippines, with Brua Flores Ecofarm being one of the main suppliers.",
+    image: "cempedak.jpg",
+    phone: "6396391000118"
   }
 ];
 
-
-// 3. FILTER VARIABLES
-
-let selectedPlace = "all";
+// State & DOM Elements
+let selectedPlace = "All";
 let selectedCategory = "all";
-let searchText = "";
 
+const grid = document.getElementById("product-grid");
+const countText = document.getElementById("result-count");
+const emptyMessage = document.getElementById("empty-message");
+const placeSelect = document.getElementById("place-select");
+const categoryButtons = document.querySelectorAll("#category-buttons .chip");
 
-// 4. GET PRODUCT INFORMATION
+// Modal Elements
+const modal = document.getElementById("product-modal");
+const modalBox = document.querySelector(".mmodal-box");
 
-function getProduct(productId) {
-  for (let i = 0; i < PRODUCTS.length; i++) {
-    if (PRODUCTS[i].id === productId) {
-      return PRODUCTS[i];
-    }
-  }
-
-  return null;
-}
-
-
-// 5. DISPLAY PRODUCTS
-
-function showProducts() {
-  let productGrid = document.getElementById("product-grid");
-  let emptyMessage = document.getElementById("empty-message");
-  let resultCount = document.getElementById("result-count");
-
-  let output = "";
-  let count = 0;
-
-  for (let i = 0; i < PRODUCTS.length; i++) {
-    let product = PRODUCTS[i];
-
-    let matchesPlace =
-      selectedPlace === "all" ||
-      product.address.includes(selectedPlace);
-
-    let matchesCategory =
-      selectedCategory === "all" ||
-      product.category === selectedCategory;
-
-    let searchContent = (
-      product.name + " " +
-      product.vendor + " " +
-      product.address + " " +
-      product.description
-    ).toLowerCase();
-
-    let matchesSearch =
-      searchContent.includes(searchText.toLowerCase());
-
-    if (matchesPlace && matchesCategory && matchesSearch) {
-      count++;
-
-      output += `
-        <article class="product-card" data-product="${product.id}">
-          <img src="images/${product.image}" alt="${product.name}">
-
-          <div class="card-info">
-            <small>${CATEGORIES[product.category]}</small>
-            <h3>${product.name}</h3>
-            <small> ${product.vendor}</small>
-
-            <div class="card-bottom">
-              <span class="price">${product.price}</span>
-              <span>View details →</span>
-            </div>
-          </div>
-        </article>
-      `;
-    }
-  }
-
-  productGrid.innerHTML = output;
-
-  emptyMessage.hidden = count !== 0;
-  productGrid.hidden = count === 0;
-
-  resultCount.textContent = "Showing " + count + " local find(s)";
-}
-
-
-// 6. SEARCH PRODUCTS
-
-document.getElementById("search-button").addEventListener("click", function () {
-  searchText = document.getElementById("search-input").value.trim();
-  showProducts();
-});
-
-document.getElementById("search-input").addEventListener("input", function () {
-  searchText = this.value.trim();
-  showProducts();
-});
-
-
-// 7. FILTER BY ADDRESS
-
-document.getElementById("place-select").addEventListener("change", function () {
-  selectedPlace = this.value;
-  showProducts();
-});
-
-
-// 8. FILTER BY CATEGORY
-
-document.getElementById("category-buttons").addEventListener("click", function (event) {
-  let category = event.target.dataset.category;
-
-  if (category) {
-    selectedCategory = category;
-
-    let buttons = document.querySelectorAll(".chip");
-
-    for (let i = 0; i < buttons.length; i++) {
-      buttons[i].classList.remove("active");
-    }
-
-    event.target.classList.add("active");
-
-    showProducts();
-  }
-});
-
-
-// 9. FILTER THROUGH FEATURED CARDS
-
-let featuredCards = document.querySelectorAll("[data-feature]");
-
-for (let i = 0; i < featuredCards.length; i++) {
-  featuredCards[i].addEventListener("click", function () {
-    selectedCategory = this.dataset.feature;
-
-    let buttons = document.querySelectorAll(".chip");
-
-    for (let j = 0; j < buttons.length; j++) {
-      buttons[j].classList.remove("active");
-
-      if (buttons[j].dataset.category === selectedCategory) {
-        buttons[j].classList.add("active");
-      }
-    }
-
-    showProducts();
+// 1. RENDER PRODUCTS TO THE GRID
+function renderProducts() {
+  const filtered = PRODUCTS.filter(item => {
+    const matchPlace = selectedPlace === "All" || item.address.includes(selectedPlace);
+    const matchCat = selectedCategory === "all" || item.category === selectedCategory;
+    return matchPlace && matchCat;
   });
+
+  countText.textContent = `Showing ${filtered.length} local ${filtered.length === 1 ? "find" : "finds"}`;
+  emptyMessage.hidden = filtered.length > 0;
+
+  grid.innerHTML = filtered.map(item => `
+    <article class="product-card" data-id="${item.id}">
+      <img src="images/${item.image}" alt="${item.name}">
+      <div class="card-info">
+        <small>${CATEGORIES[item.category]}</small>
+        <h3>${item.name}</h3>
+        <small>${item.vendor}</small>
+        <div class="card-bottom">
+          <span class="price">${item.price} <small>${item.unit}</small></span>
+          <span>View details →</span>
+        </div>
+      </div>
+    </article>
+  `).join("");
 }
 
+// 2. SHOW PRODUCT DETAILS MODAL (Triggered when clicking any product card)
+function showProductDetails(productId) {
+  const product = PRODUCTS.find(p => p.id === productId);
+  if (!product) return;
 
-// 10. OPEN PRODUCT DETAILS
+  document.getElementById("modal-image").src = `images/${product.image}`;
+  document.getElementById("modal-image").alt = product.name;
+  document.getElementById("modal-category").textContent = CATEGORIES[product.category];
+  document.getElementById("modal-title").textContent = product.name;
+  document.getElementById("modal-price").textContent = `${product.price} (${product.unit})`;
+  document.getElementById("modal-description").textContent = product.description;
+  document.getElementById("modal-vendor").textContent = product.vendor;
+  document.getElementById("modal-address").textContent = product.address;
+  document.getElementById("modal-availability").textContent = product.availability;
+  document.getElementById("modal-contact").href = `tel:+${product.phone}`;
 
-function openProduct(productId) {
-  let product = getProduct(productId);
-
-  if (!product) {
-    return;
-  }
-
-  document.getElementById("modal-image").src =
-    "images/" + product.image;
-
-  document.getElementById("modal-image").alt =
-    product.name;
-
-  document.getElementById("modal-category").textContent =
-    CATEGORIES[product.category];
-
-  document.getElementById("modal-title").textContent =
-    product.name;
-
-  document.getElementById("modal-price").textContent =
-    product.price + " " + product.unit;
-
-  document.getElementById("modal-description").textContent =
-    product.description;
-
-  document.getElementById("modal-vendor").textContent =
-    product.vendor;
-
-  document.getElementById("modal-address").textContent =
-    product.address;
-
-  document.getElementById("modal-availability").textContent =
-    product.availability;
-
-  document.getElementById("modal-contact").href =
-    "tel:+" + product.phone;
-
-  document.getElementById("product-modal").hidden = false;
-  document.body.style.overflow = "hidden";
+  modal.hidden = false;
+  modalBox.classList.add("open");
 }
 
-
-// 11. CLICK PRODUCT CARD
-
-document.getElementById("product-grid").addEventListener("click", function (event) {
-  let card = event.target.closest("[data-product]");
-
-  if (card) {
-    openProduct(card.dataset.product);
-  }
-});
-
-
-// 12. CLOSE PRODUCT DETAILS
-
-function closeProduct() {
-  document.getElementById("product-modal").hidden = true;
-  document.body.style.overflow = "";
+function closeProductDetails() {
+  modal.hidden = true;
+  modalBox.classList.remove("open");
 }
 
-let closeButtons = document.querySelectorAll("[data-close]");
-
-for (let i = 0; i < closeButtons.length; i++) {
-  closeButtons[i].addEventListener("click", closeProduct);
-}
-
-document.addEventListener("keydown", function (event) {
-  if (event.key === "Escape") {
-    closeProduct();
-  }
+// 3. EVENT LISTENERS
+// Click on a product card in the grid
+grid.addEventListener("click", (e) => {
+  const card = e.target.closest(".product-card");
+  if (card) showProductDetails(card.dataset.id);
 });
 
-
-// 13. VENDOR FORM
-
-document.getElementById("vendor-form").addEventListener("submit", function (event) {
-  event.preventDefault();
-
-  let name = document.getElementById("vendor-name").value.trim();
-  let story = document.getElementById("vendor-story").value.trim();
-  let message = document.getElementById("form-message");
-
-  if (name === "" || story.length < 20) {
-    message.textContent =
-      "Please complete all fields and write at least 20 characters about your product.";
-
-    message.hidden = false;
-    return;
-  }
-
-  message.textContent =
-    "Thank you, " + name + "! Your sample listing request has been received.";
-
-  message.hidden = false;
-
-  this.reset();
+// Close modal when clicking backdrop or '×' button
+document.querySelectorAll("[data-close]").forEach(btn => {
+  btn.addEventListener("click", closeProductDetails);
 });
 
-
-// 14. MOBILE NAVIGATION
-
-let menuToggle = document.getElementById("menu-toggle");
-let navMenu = document.getElementById("nav-menu");
-
-menuToggle.addEventListener("click", function () {
-  navMenu.classList.toggle("open");
+// Filter by Place
+placeSelect.addEventListener("change", (e) => {
+  selectedPlace = e.target.value;
+  renderProducts();
 });
 
-let navLinks = navMenu.querySelectorAll("a");
-
-for (let i = 0; i < navLinks.length; i++) {
-  navLinks[i].addEventListener("click", function () {
-    navMenu.classList.remove("open");
+// Filter by Category Chips
+categoryButtons.forEach(btn => {
+  btn.addEventListener("click", () => {
+    categoryButtons.forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    selectedCategory = btn.dataset.category;
+    renderProducts();
   });
-}
+});
 
+// Featured cards quick-filter
+document.querySelectorAll("[data-feature]").forEach(link => {
+  link.addEventListener("click", () => {
+    const cat = link.dataset.feature;
+    const matchingChip = document.querySelector(`.chip[data-category="${cat}"]`);
+    if (matchingChip) matchingChip.click();
+  });
+});
 
-// 15. START THE WEBSITE
+// Vendor listing form submission
+document.getElementById("vendor-form").addEventListener("submit", (e) => {
+  e.preventDefault();
+  window.location.href = "404.html";
+});
 
-showProducts();
+// Initial load
+renderProducts();
