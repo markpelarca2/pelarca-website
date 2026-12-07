@@ -226,19 +226,6 @@ const PRODUCTS = [
     description: "Freshly produced milk from local cows in Bukidnon.",
     image: "dairy.jpg",
     phone: "6396391000117"
-  },
-  {
-    id: "cempedak",
-    name: "Cempedak",
-    vendor: "Brua Flores Ecofarm",
-    address: "Bocboc, Don Carlos, Bukidnon",
-    category: "food",
-    price: "₱700",
-    unit: "per kilo",
-    availability: "September to October, Monday to Saturday, 8:00 AM – 5:00 PM",
-    description: "A tropical fruit similar to jackfruit, known for its sweet aroma and taste. Don Carlos became the cempedak capital of the Philippines, with Brua Flores Ecofarm being one of the main suppliers.",
-    image: "cempedak.jpg",
-    phone: "6396391000118"
   }
 ];
 
