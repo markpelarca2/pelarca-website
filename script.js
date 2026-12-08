@@ -236,7 +236,7 @@ const PRODUCTS = [
     price: "₱700",
     unit: "per kilo",
     availability: "September to October, Monday to Saturday, 8:00 AM – 5:00 PM",
-    description: "A tropical fruit similar to jackfruit, known for its sweet aroma and taste. Don Carlos became the cempedak capital of the Philippines, with Brua Flores Ecofarm being one of the main suppliers.",
+    description: "A tropical fruit similar to jackfruit, known for its sweet aroma and taste. Don Carlos became the cempedak capital of",
     image: "cempedak.jpg",
     phone: "6396391000118"
   }
@@ -345,11 +345,25 @@ document.querySelectorAll("[data-feature]").forEach(link => {
   });
 });
 
-// Vendor listing form submission
-document.getElementById("vendor-form").addEventListener("submit", (e) => {
-  e.preventDefault();
-  window.location.href = "404.html";
-});
+// Validate vendor form, clear inputs, and reveal confirmation message
+const vendorForm = document.getElementById("vendor-form");
+const formMessage = document.getElementById("form-message");
+
+if (vendorForm && formMessage) {
+  vendorForm.addEventListener("submit", (e) => {
+    e.preventDefault();
+
+    if (!vendorForm.checkValidity()) {
+      vendorForm.reportValidity();
+      return;
+    }
+
+    formMessage.textContent = "Thank you! Your sample listing request has been received.";
+    formMessage.hidden = false;
+    formMessage.style.display = "block";
+    vendorForm.reset();
+  });
+}
 
 // Initial load
 renderProducts();

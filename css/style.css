@@ -402,7 +402,6 @@ select {
   padding: 27px 24px;
   border-radius: 14px;
   background: var(--cream);
-  transition: transform 0.35s ease;
 }
 
 .benefits-grid article > span {
@@ -491,14 +490,13 @@ select {
 .vendor-form textarea { resize: vertical; }
 .wide { grid-column: 1 / -1; }
 
-.form-message {
-  margin: 0;
-  padding: 12px;
-  border-radius: 8px;
-  background: var(--sage);
-  color: var(--green);
+.contact .form-message,
+#form-message {
+  color: var(--ink);
+  font-weight: 600;
+  text-align: center;
+  margin-top: 0.5rem;
 }
-
 /* Footer */
 .footer {
   padding: 48px 0 32px;

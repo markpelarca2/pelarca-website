@@ -10,15 +10,13 @@
     <script src="script.js" defer></script>
 </head>
 <body>
-</head>
-<body>
     <header class="header" id="top">
         <div class="container nav-wrap">
             <a class="logo" href="#top">LocalBite<span>.</span></a>
             <nav id="nav-menu">
                 <a href="#explore">Explore</a>
                 <a href="#featured">Featured</a>
-                <a href="about">About</a>
+                <a href="#about">About</a>
                 <a href="#contact">Contact</a>
                 <a class="button small" href="#contact">List your business</a>
             </nav>
@@ -29,7 +27,7 @@
             <div class="container hero-content">
                 <p class="eyebrow light">Discover. Experience. Support local.</p>
                 <h1>Find your <span>local flavor.</span></h1>
-                <p>Discover authentic regional delicacies, home-based makers, and small businesses across the Philippines. 
+                <p>Discover authentic regional delicacies, home-based makers, and small businesses across the Philippines.
                     Explore local specialties and connect with vendors directly.</p>
                 <div class="hero-buttons">
                     <a class="button" href="#explore">Explore local finds</a>
@@ -44,7 +42,7 @@
         </section>
         <section class="intro section">
             <div class="container narrow">
-                <p class="eyebrow"> A taste of local life</p>
+                <p class="eyebrow">A taste of local life</p>
                 <h2>Every place has something<br><span>worth discovering.</span></h2>
                 <p>From hometown delicacies to handmade treasures, LocalBite brings local products and small businesses closer to people looking for something authentic.</p>
             </div>
@@ -57,7 +55,7 @@
                     <p>Search a dish, a vendor, or a town, or browse by places and category.</p>
                 </div>
                 <div class="filters">
-                    <label> Place
+                    <label>Place
                         <select id="place-select">
                             <option value="All">All places in the Philippines</option>
                             <option value="Iloilo City, Iloilo">Iloilo City, Iloilo</option>
@@ -102,9 +100,9 @@
                     <h2>Featured local finds.</h2>
                 </div>
                 <div class="featured-grid">
-                    <a class="feature-card feature-food href=#explore data-feature=food">
+                    <a class="feature-card feature-food" href="#explore" data-feature="food">
                         <div>
-                            <span class="tag"> Featured find</span>
+                            <span class="tag">Featured find</span>
                             <h3>Taste of traditions</h3>
                             <p>Discover the flavors that make local food special.</p>
                             <strong>Browse food &amp; delicacies</strong>
@@ -131,7 +129,7 @@
                     <article>
                         <span>01</span>
                         <h3>Discover more</h3>
-                        <p>Find local delecacies, products and businesses in one convenient directory instead of scattered posts.</p>
+                        <p>Find local delicacies, products and businesses in one convenient directory instead of scattered posts.</p>
                     </article>
                     <article>
                         <span>02</span>
@@ -146,12 +144,12 @@
                 </div>
             </div>
         </section>
-        <section class="section about" id="about" >
-            <div class="container about-grid" >
+        <section class="section about" id="about">
+            <div class="container about-grid">
                 <img src="images/dairy.jpg" alt="Traditional Hablon weaving">
                 <div>
                     <h2>About us</h2>
-                    <p>LocalBite is a local discovery platform created to connect people with thw products, flavors and small business that make every community unique.</p>
+                    <p>LocalBite is a local discovery platform created to connect people with the products, flavors and small businesses that make every community unique.</p>
                     <p>We believe local entrepreneurs and artisans deserve opportunities to reach more people. Our directory keeps the vendor, the place and the contact details together in one view.</p>
                     <a class="button" href="#contact">List your business</a>
                 </div>
@@ -168,7 +166,7 @@
                         <li>Featured placement for a small monthly fee</li>
                         <li>No online ordering system to manage</li>
                     </ul>
-                    <p class="contact-note">Prefer email? <a href="LocalBite@gmail.com">LocalBiteOfficial@gmail.com</a></p>
+                    <p class="contact-note">Prefer email? <a href="mailto:LocalBiteOfficial@gmail.com">LocalBiteOfficial@gmail.com</a></p>
                 </div>
                 <form class="vendor-form" id="vendor-form">
                     <label>Your name<input id="vendor-name" required></label>
@@ -206,10 +204,10 @@
                             <option>Local products</option>
                         </select>
                     </label>
-                    <label class="wide">Mobile number><input id="vendor-contact" type="tel" placeholder="0917 000 0000" required></label>
+                    <label class="wide">Mobile number<input id="vendor-contact" type="tel" placeholder="0917 000 0000" required></label>
                     <label class="wide">What do you sell?<textarea id="vendor-story" rows="4" minlength="20" required></textarea></label>
                     <button class="button wide" type="submit">Request a listing</button>
-                    <p class="form-message wide" id="form-message" hidden> Thank you! Your sample listing request has been received.</p>
+                    <p class="form-message wide" id="form-message" hidden>Thank you! Your sample listing request has been received.</p>
                 </form>
             </div>
         </section>
@@ -230,12 +228,12 @@
             <div>
                 <h3>Get in touch</h3>
                 <p>Have questions or want to be featured?</p>
-                <a href="LocalBite@gmail.com">LocalBiteOfficial@gmail.com</a>
+                <a href="mailto:LocalBiteOfficial@gmail.com">LocalBiteOfficial@gmail.com</a>
             </div>
         </div>
     </footer>
     <div class="modal" id="product-modal" hidden>
-        <div class="modal-backdrop" data-close></div></div>
+        <div class="modal-backdrop" data-close></div>
         <div class="mmodal-box">
             <button class="modal-close" data-close>×</button>
             <img id="modal-image" src="" alt="">
